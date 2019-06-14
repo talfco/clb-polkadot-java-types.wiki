@@ -1,4 +1,4 @@
-Here the roadmap will be shown
+In the Pre-Inception phase, the overall project delivery was divided into four Milestones, which are named after the four highest mountains in Spain.
 
 # Milestone: Veleta 
 

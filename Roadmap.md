@@ -1,6 +1,8 @@
 Here the roadmap will be shown
 
-# Milestone: 
+# Milestone: Veleta 
+
+![Veleta](https://upload.wikimedia.org/wikipedia/commons/1/1d/Veleta-pico.JPG)
 
 ***
 

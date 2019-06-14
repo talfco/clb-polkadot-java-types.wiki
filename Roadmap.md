@@ -1,6 +1,17 @@
 In the Pre-Inception phase, the overall project delivery was divided into four Milestones, which are named after the four highest mountains in Spain.
 
-# Milestone: Veleta 
+***
+
+# Milestone: Veleta (3396 m)
+
+Delivery of the first iteration of the ported Polkadot Java Library, which covers the types which are part of the codec and primitives package (https://www.npmjs.com/package/@polkadot/types). The codec package covers 15 type definitions, the primitives package 34 type definitions. 
+
+The Delivery will consist of the 
+
+* java source code, 
+* unit tests for all types, 
+* documentation, 
+* Medium Blog article
 
 ![Veleta](https://upload.wikimedia.org/wikipedia/commons/1/1d/Veleta-pico.JPG)
 

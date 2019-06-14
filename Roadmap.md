@@ -17,9 +17,18 @@ The Delivery will consist of the
 
 ***
 
-# Milestone: Aneto
+# Milestone: Aneto (3528 m)
 
 ![Aneto](https://upload.wikimedia.org/wikipedia/commons/b/b5/Aneto_from_Medium_Ibon_Coronas.jpg)
+
+Delivery of the second iteration of the ported Polkadot Java Library, which covers the types which are part of the substrate package. The package covers around 75 additional type definitions. 
+
+The Delivery will consist of the 
+
+* java source code, 
+* unit tests for all types, 
+* documentation, 
+* Medium Blog article
 
 ***
 

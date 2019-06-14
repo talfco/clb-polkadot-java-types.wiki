@@ -1,5 +1,7 @@
 In the Pre-Inception phase, the overall project delivery was divided into four Milestones, which are named after the four highest mountains in Spain.
 
+Actual Progress can be found here: [https://github.com/talfco/clb-polkadot-java-types/milestones](Github  Project Milestones)
+
 ***
 
 # Milestone: Veleta (3396 m)

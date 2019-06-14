@@ -3,7 +3,7 @@ Here the roadmap will be shown
 
 # Milestone: Mulhacen
 
-![Mulhacen](https://de.wikipedia.org/wiki/Mulhac%C3%A9n#/media/Datei:Mulhacen_Winter.jpg)
+![Mulhacen](https://upload.wikimedia.org/wikipedia/commons/7/7b/Mulhacen_Winter.jpg)
 
 # Milestone: Teide
 

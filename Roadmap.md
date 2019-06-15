@@ -39,7 +39,7 @@ The Delivery will consist of the
 
 # Milestone: Mulhacen (3478 m)
 
-Delivery of the third iteration of the ported Polkadot Java Library, which covers an integration test bed. A simple Java-based Polkadot Network Listener will be provided which is listening on the Websocket interface for blockchain events. A blockchain event trigger will be consumed and converted using the Java Polkadot Java library. Certain verification checks will be run and written to a file. For this mile tone, 5-10 event subscription will be managed. 
+Delivery of the third iteration of the ported Polkadot Java Library, which covers an integration test bed. A simple Java-based Polkadot Network Listener will be provided which is listening on the Websocket interface for blockchain events. A blockchain event trigger will be consumed and converted using the Java Polkadot Java library. Certain verification checks will be run and written to a file. For this milestone, 5-10 event subscription will be managed. 
 
 The Delivery will consist of the 
 

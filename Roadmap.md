@@ -12,6 +12,7 @@ The Delivery will consist of the
 
 * java source code, 
 * unit tests for all types, 
+* central maven library distribution,
 * documentation, 
 * Medium Blog article
 
@@ -27,6 +28,7 @@ The Delivery will consist of the
 
 * java source code, 
 * unit tests for all types, 
+* central maven library distribution,
 * documentation, 
 * Medium Blog article
 

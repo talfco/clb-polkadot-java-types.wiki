@@ -11,3 +11,8 @@ Welcome to the clb-polkadot-java-types wiki!
 ## 27th June 2019
 The Milestone Veleta Proposal got funded by the Reputation Holders of the PolkaDAO. So work can start with around two weeks delay. Didn't take into consideration the two-week voting process, therefore adjusted some dates about the first milestone (shifted by one week)
 * [Link to PolkaDAO (DAOStack) Proposal ](https://alchemy.daostack.io/dao/0x440583455bcd85ab2bd429c015d3aabcae135f0a/proposal/0x0798839173cd9ce679d728de5988899b96ca2280a3e24e463a711c37138d5c96)
+
+## 30th June 2019 - Week 1
+* Deep dive review of the Polkadot-JS and Polkascan Python library about their implementation strategy of the codec library. 
+* Took decision to follow the implementation pattern of Polkadot-JS API library
+* Implementation and Unit-Testing of fixed length unsigned integer and their codec completed 

@@ -5,3 +5,9 @@ Welcome to the clb-polkadot-java-types wiki!
 * **[Project Roadmap](https://github.com/talfco/clb-polkadot-java-types/wiki/Roadmap)** provides you with an overview of the planned milestones of this development project
 * **[Project Timeline](https://github.com/talfco/clb-polkadot-java-types/milestones?direction=asc&sort=due_date&state=open)** defined as Github Milestones. Each Git task/issue of the project will be assigned to one of the deliver milestones.
 * **[Project Dashboard](https://github.com/talfco/clb-polkadot-java-types/projects/1)** the current project status
+
+# Progress Report
+
+## 27th June 2019
+The Milestone Veleta Proposal got funded by the Reputation Holder of the PolkaDAO. So work can start with around two weeks delay. Didn't took into consideration the lengthy voting process. 
+[Link to PolkaDAO (DAOStack) Proposal ](https://alchemy.daostack.io/dao/0x440583455bcd85ab2bd429c015d3aabcae135f0a/proposal/0x0798839173cd9ce679d728de5988899b96ca2280a3e24e463a711c37138d5c96)

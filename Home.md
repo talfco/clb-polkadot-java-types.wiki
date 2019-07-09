@@ -17,3 +17,6 @@ The Milestone Veleta Proposal got funded by the Reputation Holders of the PolkaD
 * Deep dive review of the Polkadot-JS and Polkascan Python library about their implementation strategy of the codec library. 
 * Took decision to follow the implementation pattern of Polkadot-JS API library
 * Implementation and Unit-Testing of fixed length unsigned integer and their codec completed 
+
+## 7th July 2019 - Week 2
+* Around 25 types implemented and partially tested

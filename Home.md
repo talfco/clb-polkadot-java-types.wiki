@@ -20,4 +20,5 @@ The Milestone Veleta Proposal got funded by the Reputation Holders of the PolkaD
 
 ## 7th July 2019 - Week 2
 * Around 25 types implemented and partially tested
-* Due to the fact that Web3 Foundation was announcing as part of their ["Web3 Foundation Grants — Wave Two"](https://medium.com/web3foundation/web3-foundation-grants-wave-two-recipients-16d9b996501d) a ["Substrate Java API](https://github.com/polkadot-java) the development of this Java Type library was stoppedn
+* Due to the fact that Web3 Foundation was announcing as part of their ["Web3 Foundation Grants — Wave Two"](https://medium.com/web3foundation/web3-foundation-grants-wave-two-recipients-16d9b996501d) a ["Substrate Java API](https://github.com/polkadot-java) the development of this Java Type library was stopped.
+* The project scope will be readjusted and the outstanding Blog articles will be adjusted to cover an introduction to the Substrate Java API library which newly got granted.
